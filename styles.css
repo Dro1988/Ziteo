@@ -188,3 +188,6 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin-bottom: 8px; text-align: cent
   .plans-3 { grid-template-columns: 1fr; max-width: 560px; }
   .steps-4 { grid-template-columns: repeat(2, 1fr); }
 }
+
+.promo-banner{display:inline-block;background:#c8102e;color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:.2px;padding:10px 22px;border-radius:999px;margin:6px 0 4px}
+.price s{opacity:.55;font-weight:600}
